@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TTF². Technology Towards Freedom. Intelligence in service of life.">
+  <meta name="theme-color" content="#f8f8f8">
+  <title>TTF² · Technology Towards Freedom</title>
+  <style>
+    @font-face {
+      font-family: Roboto;
+      src: url("./roboto-latin.woff2") format("woff2");
+      font-weight: 400 700;
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "Noto Sans Hebrew";
+      src: url("./noto-sans-hebrew.woff2") format("woff2");
+      font-display: swap;
+    }
+
+    :root {
+      color-scheme: light;
+      font-family: Roboto, Arial, sans-serif;
+      background: #f8f8f8;
+      color: #101010;
+    }
+
+    body {
+      display: grid;
+      place-items: center;
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+    }
+
+    main {
+      box-sizing: border-box;
+      width: min(100%, 424px);
+      padding: 32px 16px;
+      text-align: center;
+    }
+
+    h1, h2, p { margin: 0; }
+    p { font-size: 17px; line-height: 1.45; }
+    [lang="he"] { font-family: "Noto Sans Hebrew", Roboto, sans-serif; font-size: 18px; }
+
+    .card {
+      padding: 20px 19px 23px;
+      border: 1px solid #dfdfdf;
+      border-radius: 16px;
+    }
+
+    h1 { font-size: 29px; line-height: 1.2; }
+    .name { margin-top: 13px; font-size: clamp(17px, 5.4vw, 22px); font-weight: 700; }
+    .translation { margin-top: 11px; }
+
+    hr {
+      margin: 18px 0 17px;
+      border: 0;
+      border-top: 1px solid #dfdfdf;
+    }
+
+    .tagline, .freedom p { color: #595959; }
+    .freedom { margin-top: 21px; }
+    .freedom + .freedom { margin-top: 25px; }
+    .freedom h2 { font-size: 17px; line-height: 1.4; }
+    .freedom p { margin-top: 11px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="card">
+      <h1>TTF²</h1>
+      <p class="name">Technology Towards Freedom</p>
+      <p class="translation" lang="he" dir="rtl">טכנולוגיה בדרך לחופש</p>
+      <hr>
+      <p class="tagline">Intelligence in service of life.</p>
+      <p class="translation" lang="he" dir="rtl">אינטליגנציה בשירות החיים.</p>
+    </header>
+    <section class="freedom">
+      <h2>Freedom from survival</h2>
+      <p lang="he" dir="rtl">חופש מכורח ההישרדות</p>
+    </section>
+    <section class="freedom">
+      <h2>Freedom to create</h2>
+      <p lang="he" dir="rtl">חופש ליצור</p>
+    </section>
+  </main>
+</body>
+</html>
